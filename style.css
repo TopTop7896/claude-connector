@@ -1,0 +1,5 @@
+:root { color-scheme: light dark; }
+body { font-family: 'Noto Sans', 'Sarabun', sans-serif; max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem; line-height: 1.65; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 .5rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 .25rem; }
+footer { margin-top: 3rem; font-size: .9rem; opacity: .75; }
